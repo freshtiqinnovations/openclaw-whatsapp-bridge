@@ -1,0 +1,43 @@
+
+# Secrets
+.env
+.env*
+secrets/
+keys/
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
+*.jsonl
+
+# Sessions
+session/
+sessions/
+*.session
+
+# Runtime
+tmp/
+temp/
+cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Archives
+*.tar
+*.tar.gz
+*.zip
+
